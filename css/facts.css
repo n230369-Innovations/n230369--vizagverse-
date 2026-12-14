@@ -1,0 +1,272 @@
+.facts-section {
+    padding: 20px 7%;
+    height: auto;
+}
+
+.facts-section > h2 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 50px;
+}
+
+.facts-section h2 span {
+    background: var(--gold);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.facts-section h3 {
+    margin-bottom: 22px;
+    font-size: 1.4rem;
+}
+
+.personality-area {
+    margin-bottom: 55px;
+}
+.personality-list {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    padding: 5px 2px 15px;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+}
+
+.personality-list::-webkit-scrollbar {
+    display: none;
+}
+
+.person-card {
+    position: relative;
+    flex: 1 0 220px;
+    height: 330px;
+    border-radius: 15px;
+    overflow: hidden;
+    cursor: pointer;
+    scroll-snap-align:start;
+    background: var(--surface);
+}
+
+.person-card img {
+    width: 100%;
+    height: 100%;
+    object-fit:cover;
+    transition: transform .5s ease;
+}
+
+.person-info {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    padding: 20px;
+    color: #fff;
+    background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, .9),
+        rgba(0, 0, 0, .35) 45%,
+        transparent
+    );
+    opacity: 0;
+    transition: opacity .35s ease;
+}
+
+.person-info h4 {
+    color: #F5D18B;
+    font-size: 1.2rem;
+    margin-bottom: 6px;
+}
+
+.person-info p {
+    color: #fff;
+    font-size: .9rem;
+    line-height: 1.5;
+}
+
+.person-card:hover img {
+    transform: scale(1.08);
+}
+
+.person-card:hover .person-info {
+    opacity: 1;
+}
+/* list */
+.facts-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.fact-card {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 22px;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    background: var(--card);
+    transition: transform .3s, border-color .3s;
+}
+
+.fact-card:hover {
+    transform: translateY(-5px);
+    border-color: #B88646;
+}
+
+.fact-card i {
+    flex-shrink: 0;
+    font-size: 25px;
+    color: #B88646;
+}
+
+.fact-card h4 {
+    color: var(--text);
+    margin-bottom: 6px;
+}
+
+.fact-card p {
+    color: var(--muted);
+    line-height: 1.5;
+    font-size: .92rem;
+}
+
+/* ==============================
+   MOBILE
+================================ */
+
+@media (max-width: 650px) {
+
+    .facts-section {
+        padding: 60px 5%;
+    }
+
+    .facts-section > h2 {
+        font-size: 1.8rem;
+        margin-bottom: 35px;
+        margin-top:-20px;
+    }
+
+    .facts-section h3 {
+        font-size: 1.25rem;
+    }
+
+    .personality-area {
+        margin-bottom: 40px;
+    }
+
+    .personality-list {
+        gap: 12px;
+        padding: 5px 0 15px;
+        scroll-snap-type: x mandatory;
+    }
+
+    .person-card {
+        flex: 0 0 100%;
+        height: 370px;
+        scroll-snap-align: center;
+    }
+
+    .person-card img {
+        transform: none;
+    }
+
+    .person-info {
+        opacity: 1;
+        padding: 22px;
+    }
+
+    .person-info h4 {
+        color: #FFD98E;
+        font-size: 1.3rem;
+    }
+
+    .person-info p {
+        color: #fff;
+        font-size: .95rem;
+    }
+
+    .facts-list {
+        grid-template-columns: 1fr;
+        gap: 13px;
+    }
+
+    .fact-card {
+        padding: 18px;
+        gap: 15px;
+    }
+
+    .fact-card i {
+        font-size: 22px;
+    }
+}
+
+
+/* ==============================
+   SMALL MOBILE
+================================ */
+
+@media (max-width: 380px) {
+
+    .facts-section > h2 {
+        font-size: 1.6rem;
+    }
+
+    .person-card {
+        height: 370px;
+    }
+
+    .person-info {
+        padding: 16px;
+    }
+
+    .person-info h4 {
+        font-size: 1.1rem;
+    }
+
+    .person-info p {
+        font-size: .85rem;
+    }
+
+    .fact-card {
+        padding: 15px;
+    }
+}
+/* Swipe Hint */
+.swipe-hint {
+    display: none;
+}
+
+@media (max-width: 650px) {
+    .swipe-hint {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 8px;
+        color: var(--muted);
+        font-size: .8rem;
+        margin: -12px 2px 15px;
+    }
+
+@media (max-width: 650px) {
+    .swipe-hint {
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+        gap: 8px;
+        color: var(--muted);
+        font-size: .6rem;
+        margin: -20px 5px 15px;
+        animation:blink 3s infinite linear;
+    }
+    .person-card {
+        flex: 0 0 98%;
+    }
+    @keyframes blink {
+        to{
+            opacity: 0;
+        }
+    }
+}
+}

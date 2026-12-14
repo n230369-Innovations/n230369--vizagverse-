@@ -1,0 +1,294 @@
+
+.places-section {
+    padding: 80px 7%;
+    background: var(--bg);
+    overflow: hidden;
+}
+
+
+/* MAIN HEADING */
+
+.places-heading {
+    text-align: center;
+    margin-bottom: 65px;
+}
+
+.places-heading .section-tag {
+    color: var(--muted);
+    font-size: 0.72rem;
+    letter-spacing: 3px;
+    font-weight: 600;
+}
+
+.places-heading h2 {
+    color: var(--text);
+    font: 500 clamp(2rem, 4vw, 3rem) Georgia, serif;
+    margin: 12px 0;
+}
+
+.places-heading h2 span {
+    color: #A66B43;
+}
+
+.places-heading p {
+    color: var(--muted);
+    font-size: 0.95rem;
+    margin: 0;
+}
+
+
+/* ==============================
+   CATEGORY HEADING
+============================== */
+
+.place-category {
+    margin-bottom: 55px;
+}
+
+.category-heading {
+    margin-bottom: 22px;
+}
+
+.category-tag {
+    display: block;
+    color: var(--muted);
+    font-size: 0.68rem;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.category-heading h3 {
+    color: var(--text);
+    font: 500 clamp(1.35rem, 2.5vw, 1.8rem) Georgia, serif;
+    margin: 0;
+}
+
+
+/* ==============================
+   SLIDER LAYOUT
+============================== */
+
+.place-slider {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+}
+
+.place-swiper {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+}
+
+.place-swiper .swiper-slide {
+    height: auto;
+}
+
+
+/* ==============================
+   SIDE NAVIGATION BUTTONS
+============================== */
+
+.place-slider .place-prev,
+.place-slider .place-next {
+    flex-shrink: 0;
+    width: 35px;
+    height: 45px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: none;
+    outline: none;
+    background: transparent;
+
+    color: var(--text);
+    font-size: 1.1rem;
+
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.place-slider .place-prev:hover,
+.place-slider .place-next:hover {
+    color: #A66B43;
+    transform: scale(1.2);
+}
+
+.place-slider .place-prev:disabled,
+.place-slider .place-next:disabled {
+    opacity: 0.3;
+    cursor: not-allowed;
+    transform: none;
+}
+
+
+/* ==============================
+   PLACE CARDS
+============================== */
+
+.place-card {
+    position: relative;
+    width: 100%;
+    height: 310px;
+
+    overflow: hidden;
+    border-radius: 9px;
+
+    cursor: pointer;
+    background: var(--surface);
+}
+
+.place-card img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+    transition: transform 0.7s ease;
+}
+
+
+/* BOTTOM GRADIENT */
+
+.place-card::after {
+    content: "";
+    position: absolute;
+    inset: 35% 0 0;
+
+    background: linear-gradient(
+        to bottom,
+        transparent,
+        rgba(20, 15, 10, 0.8)
+    );
+
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+
+/* PLACE NAME */
+
+.place-card h4 {
+    position: absolute;
+    z-index: 2;
+
+    left: 20px;
+    bottom: 18px;
+
+    margin: 0;
+    color: #fff;
+
+    font-size: 1.1rem;
+    font-weight: 500;
+
+    opacity: 0;
+    transform: translateY(12px);
+
+    transition: 0.4s ease;
+}
+
+
+/* HOVER EFFECT */
+
+.place-card:hover img {
+    transform: scale(1.08);
+}
+
+.place-card:hover::after {
+    opacity: 1;
+}
+
+.place-card:hover h4 {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* ==============================
+   TABLET
+============================== */
+
+@media (max-width: 900px) {
+
+    .places-section {
+        padding: 65px 5%;
+    }
+
+    .place-card {
+        height: 270px;
+    }
+
+}
+
+
+/* ==============================
+   MOBILE
+============================== */
+
+@media (max-width: 600px) {
+
+    .places-section {
+        padding: 55px 3%;
+    }
+
+    .places-heading {
+        margin-bottom: 45px;
+    }
+
+    .places-heading p {
+        font-size: 0.85rem;
+    }
+
+    .place-category {
+        margin-bottom: 42px;
+    }
+
+    .category-heading {
+        margin-bottom: 16px;
+    }
+
+    .category-tag {
+        font-size: 0.58rem;
+        letter-spacing: 1.5px;
+    }
+
+    .category-heading h3 {
+        font-size: 1.3rem;
+    }
+
+    /* Side arrows */
+
+    .place-slider {
+        gap: 3px;
+    }
+
+    .place-slider .place-prev,
+    .place-slider .place-next {
+        width: 22px;
+        height: 40px;
+        font-size: 0.85rem;
+    }
+
+    /* Image */
+
+    .place-card {
+        height: 260px;
+    }
+
+    .place-card::after {
+        opacity: 1;
+    }
+
+    .place-card h4 {
+        opacity: 1;
+        transform: translateY(0);
+
+        left: 15px;
+        bottom: 15px;
+        font-size: .8rem;
+    }
+
+}

@@ -1,0 +1,323 @@
+.travel-section {
+    padding: 85px 7%;
+    background: var(--bg);
+}
+
+.travel-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.travel-heading .section-tag {
+    color: var(--muted);
+    font-size: .72rem;
+    letter-spacing: 3px;
+    font-weight: 600;
+}
+
+.travel-heading h2 {
+    color: var(--text);
+    font: 500 clamp(2rem, 4vw, 3rem) Georgia, serif;
+    margin: 12px 0;
+}
+
+.travel-heading h2 span {
+    color: #A66B43;
+}
+
+.travel-heading p {
+    color: var(--muted);
+    font-size: .95rem;
+}
+
+/* MAIN LAYOUT */
+
+.travel-container {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 30px;
+    align-items: stretch;
+}
+
+/* MAP */
+
+.travel-map {
+    position: relative;
+    min-height: 400px;
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(166, 107, 67, .12);
+}
+
+.travel-map iframe {
+    width: 100%;
+    height: 100%;
+    min-height: 470px;
+    display: block;
+    border: 0;
+}
+/* TRIP PLANNER */
+
+.trip-planner {
+    padding: 20px;
+    border-radius: 12px;
+    background: var(--card);
+    box-shadow: 0 10px 30px rgba(166, 107, 67, .10);
+}
+
+.planner-heading {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 28px;
+}
+
+.planner-icon {
+    width: 45px;
+    height: 45px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--surface);
+    color: #A66B43;
+    font-size: 1.1rem;
+}
+
+.planner-tag {
+    color: #A66B43;
+    font-size: .68rem;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+.planner-heading h3,
+.itinerary-heading h3 {
+    margin: 5px 0 0;
+    color: var(--text);
+    font: 500 1.6rem Georgia, serif;
+}
+
+.planner-field {
+    margin-bottom: 23px;
+}
+
+.planner-field > label {
+    display: block;
+    margin-bottom: 10px;
+    color: var(--text);
+    font-size: .88rem;
+    font-weight: 600;
+}
+
+.planner-field select {
+    width: 100%;
+    padding: 12px 13px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    outline: none;
+    background: var(--bg);
+    color: var(--text);
+    font: inherit;
+    font-size: .86rem;
+}
+
+.planner-field select:focus {
+    border-color: #A66B43;
+}
+
+/* INTEREST OPTIONS */
+
+.interest-options {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.interest-options label {
+    cursor: pointer;
+}
+
+.interest-options input {
+    display: none;
+}
+
+.interest-options span {
+    display: block;
+    padding: 10px 9px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    background: var(--bg);
+    color: var(--muted);
+    text-align: center;
+    font-size: .78rem;
+    transition: .25s ease;
+}
+
+.interest-options input:checked + span {
+    border-color: #A66B43;
+    background: rgba(166, 107, 67, .10);
+    color: #A66B43;
+}
+
+/* PLAN BUTTON */
+
+.plan-trip-btn {
+    width: 100%;
+    padding: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    border: none;
+    border-radius: 6px;
+    background: #80502F;
+    color: white;
+    font: inherit;
+    font-size: .9rem;
+    cursor: pointer;
+    transition: .3s ease;
+}
+
+.plan-trip-btn:hover {
+    background: #A66B43;
+    transform: translateY(-2px);
+}
+
+.planner-note {
+    margin: 17px 0 0;
+    color: var(--muted);
+    font-size: .76rem;
+    text-align: center;
+}
+
+.planner-note i {
+    color: #A66B43;
+    margin-right: 5px;
+}
+
+/* GENERATED scgedule */
+.itinerary-section {
+    margin-top: 5px;
+    padding: 10px;
+    border-radius: 12px;
+    background: var(--card);
+    box-shadow: 0 10px 30px rgba(166, 107, 67, .10);
+}
+
+.itinerary-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.reset-trip-btn {
+    border: 1px solid var(--border);
+    border-radius: 40%;
+    padding: 9px 13px;
+    background: transparent;
+    color: var(--muted);
+    cursor: pointer;
+}
+
+.reset-trip-btn:hover {
+    color: #A66B43;
+    border-color: #A66B43;
+}
+
+.itinerary-output {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.day-plan {
+    padding: 20px;
+    border-radius: 8px;
+    background: var(--bg);
+}
+
+.day-plan h4 {
+    margin: 0 0 17px;
+    color: #A66B43;
+    font: 500 1.15rem Georgia, serif;
+}
+
+.day-stop {
+    padding: 12px 0;
+    border-top: 1px solid var(--border);
+}
+
+.day-stop strong {
+    display: block;
+    color: var(--text);
+    font-size: .88rem;
+    font-weight: 600;
+}
+
+.day-stop span {
+    display: block;
+    margin-top: 5px;
+    color: var(--muted);
+    font-size: .76rem;
+}
+
+.day-stop a {
+    display: inline-block;
+    margin-top: 7px;
+    color: #A66B43;
+    font-size: .75rem;
+    text-decoration: none;
+}
+
+.day-stop a:hover {
+    text-decoration: underline;
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+    .travel-section {
+        padding: 55px 5%;
+    }
+
+    .travel-heading {
+        margin-bottom: 30px;
+    }
+
+    .travel-container {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .travel-map,
+    .travel-map iframe {
+        min-height: 320px;
+    }
+
+    .trip-planner {
+        padding: 22px 18px;
+    }
+
+    .planner-heading h3 {
+        font-size: 1.4rem;
+    }
+
+    .interest-options {
+        gap: 8px;
+    }
+
+    .itinerary-section {
+        padding: 22px 17px;
+    }
+
+    .itinerary-heading h3 {
+        font-size: 1.3rem;
+    }
+
+    .itinerary-output {
+        grid-template-columns: 1fr;
+    }
+}

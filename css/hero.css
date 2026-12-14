@@ -1,0 +1,339 @@
+.hero {
+    position: relative;
+    width: 100%;
+    height: calc(100svh - 76px);
+    min-height: 550px;
+    overflow: hidden;
+    background: #211A15;
+    isolation: isolate;
+}
+
+.hero-slide {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    padding: 8%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    opacity: 1;
+    transition: opacity .5s ease;
+}
+
+/* SLIDE TRANSITION */
+
+.hero-slide.changing {
+    opacity: 0;
+}
+
+/* DARK OVERLAY */
+
+.hero-slide::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(20, 15, 12, .88) 0%,
+            rgba(20, 15, 12, .58) 45%,
+            rgba(20, 15, 12, .12) 100%
+        );
+
+    z-index: 0;
+}
+
+/* CONTENT */
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 720px;
+    color: #fff;
+}
+
+/* SMALL TAG */
+
+.hero-content > span {
+    display: inline-block;
+    color: #E5C17A;
+
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 4px;
+
+    margin-bottom: 25px;
+}
+
+/* HEADING */
+
+.hero-content h1 {
+    color: #FFF9F0;
+
+    font-size: clamp(42px, 6.5vw, 88px);
+    font-weight: 800;
+    line-height: 1.08;
+
+    margin-bottom: 22px;
+    letter-spacing: -2px;
+}
+
+.hero-content h1 span {
+    background: linear-gradient(
+        110deg,
+        #986C2C,
+        #D6B15C,
+        #FFF0C5
+    );
+
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+/* DESCRIPTION */
+
+.hero-content p {
+    max-width: 520px;
+
+    color: #E8DED3;
+    font-size: 16px;
+    line-height: 1.8;
+
+    margin-bottom: 32px;
+}
+
+/* BUTTON */
+
+.hero-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    padding: 14px 25px;
+
+    border: 1px solid rgba(255,255,255,.3);
+    border-radius: 40px;
+
+    background: linear-gradient(
+        110deg,
+        #986C2C,
+        #D6B15C,
+        #FFF0C5
+    );
+
+    color: #302018;
+    font-size: 14px;
+    font-weight: 700;
+
+    text-decoration: none;
+    transition: .3s ease;
+}
+
+.hero-btn i {
+    transition: transform .3s ease;
+}
+
+.hero-btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 30px rgba(0,0,0,.25);
+}
+
+.hero-btn:hover i {
+    transform: translateX(5px);
+}
+
+/* ==============================
+   SLIDE INDICATORS
+============================== */
+
+.hero-dots {
+    position: absolute;
+    z-index: 5;
+
+    left: 8%;
+    bottom: 38px;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.hero-dot {
+    width: 25px;
+    height: 5px;
+
+    padding: 0;
+    border: none;
+    border-radius: 20px;
+
+    background: rgba(255,255,255,.4);
+    cursor: pointer;
+
+    transition: width .3s ease, background .3s ease;
+}
+
+.hero-dot.active {
+    width: 55px;
+    background: #E5C17A;
+}
+
+/* ==============================
+   SLIDE COUNTER
+============================== */
+
+.hero-counter {
+    position: absolute;
+    z-index: 5;
+
+    right: 8%;
+    bottom: 27px;
+
+    color: rgba(255,255,255,.7);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+
+#slideCurrent {
+    color: #E5C17A;
+    font-size: 25px;
+    font-weight: 800;
+}
+
+/* ==============================
+   TABLET
+============================== */
+
+@media (max-width: 1150px) {
+
+    .hero {
+        height: calc(100svh - 70px);
+    }
+
+    .hero-content {
+        max-width: 650px;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(42px, 7vw, 72px);
+    }
+}
+
+/* ==============================
+   MOBILE
+============================== */
+
+@media (max-width: 768px) {
+
+    .hero {
+        height: calc(100svh - 66px);
+        min-height: 520px;
+    }
+
+    .hero-slide {
+        padding: 8%;
+        background-position: center;
+    }
+
+    .hero-slide::before {
+        background: linear-gradient(
+            90deg,
+            rgba(20,15,12,.82),
+            rgba(20,15,12,.42)
+        );
+    }
+
+    .hero-content {
+        max-width: 100%;
+    }
+
+    .hero-content > span {
+        font-size: 10px;
+        letter-spacing: 2px;
+        margin-bottom: 20px;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(38px, 10vw, 58px);
+        letter-spacing: -1px;
+        line-height: 1.12;
+        margin-bottom: 18px;
+    }
+
+    .hero-content p {
+        max-width: 95%;
+        font-size: 14px;
+        line-height: 1.7;
+        margin-bottom: 25px;
+    }
+
+    .hero-btn {
+        padding: 12px 20px;
+        font-size: 12px;
+    }
+
+    .hero-dots {
+        left: 8%;
+        bottom: 30px;
+        gap: 9px;
+    }
+
+    .hero-dot {
+        width: 19px;
+        height: 4px;
+    }
+
+    .hero-dot.active {
+        width: 42px;
+    }
+
+    .hero-counter {
+        right: 8%;
+        bottom: 22px;
+        font-size: 11px;
+    }
+
+    #slideCurrent {
+        font-size: 21px;
+    }
+}
+
+/* ==============================
+   SMALL MOBILE
+============================== */
+
+@media (max-width: 380px) {
+
+    .hero {
+        min-height: 480px;
+    }
+
+    .hero-content h1 {
+        font-size: 36px;
+    }
+
+    .hero-content p {
+        font-size: 13px;
+    }
+
+    .hero-tag {
+        letter-spacing: 1px;
+    }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+    .hero-slide,
+    .hero-btn,
+    .hero-btn i,
+    .hero-dot {
+        transition: none;
+    }
+}

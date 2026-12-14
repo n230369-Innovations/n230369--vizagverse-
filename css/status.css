@@ -1,0 +1,189 @@
+.status-section {
+    padding: 80px 7%;
+    height: auto;
+}
+
+.status-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-tag {
+    color: #B88646;
+    font-size: .8rem;
+    letter-spacing: 3px;
+    font-weight: 700;
+}
+
+.status-heading h2 {
+    font-size: 2.4rem;
+    margin: 12px 0;
+}
+
+.status-heading h2 span {
+    background: var(--gold);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.status-heading p {
+    color: var(--muted);
+    font-size: .95rem;
+}
+
+/* CARDS */
+
+.status-flex {
+    display: flex;
+    flex-wrap: wrap; 
+    align-items: flex-start;
+    gap: 24px;
+}
+
+.status-card {
+    flex: 1 1 280px;
+    min-width: 0;
+    overflow: hidden;
+    border-radius: 15px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    transition: box-shadow .3s ease, transform .3s ease;
+}
+
+.status-card:hover,
+.status-card.active {
+    box-shadow: var(--shadow);
+    transform: translateY(-4px);
+}
+
+/* IMAGE */
+
+.status-image {
+    height: 250px;
+    overflow: hidden;
+}
+
+.status-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .5s ease;
+}
+
+.status-card:hover .status-image img,
+.status-card.active .status-image img {
+    transform: scale(1.06);
+}
+
+/* TEXT */
+
+.status-info {
+    padding: 12px 18px;
+}
+
+.status-info h3 {
+    color: var(--text);
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+.status-info p {
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    margin-top: 0;
+    color: var(--muted);
+    font-size: .9rem;
+    line-height: 1.5;
+    transition: max-height .4s ease,
+                opacity .3s ease,
+                margin .3s ease;
+}
+
+/* EXPAND CONTENT */
+.status-card:hover .status-info p,
+.status-card.active .status-info p {
+    max-height: 180px;
+    opacity: 1;
+    margin-top: 10px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    .status-section {
+        padding: 70px 5%;
+    }
+
+    .status-card {
+        flex-basis: 240px;
+    }
+}
+
+@media (max-width: 650px) {
+    .status-section {
+        padding: 30px 5%;
+        margin-top:-20px;
+    }
+
+    .status-heading h2 {
+        font-size: 1.2rem;
+    }
+
+    .status-heading p {
+        font-size: .8rem;
+    }
+
+    .status-flex {
+        gap: 18px;
+    }
+
+    .status-card {
+        flex: 1 1 100%;
+    }
+
+    .status-image {
+        height: 200px;
+    }
+}
+
+@media (max-width: 380px) {
+    .status-image {
+        height: 200px;
+    }
+}
+
+/* TOUCH DEVICES */
+
+@media (hover: none) {
+    .status-card:hover {
+        transform: none;
+        box-shadow: none;
+    }
+
+    .status-card:hover .status-image img {
+        transform: none;
+    }
+
+    .status-card:hover .status-info p {
+        max-height: 0;
+        opacity: 0;
+        margin-top: 0;
+    }
+
+    .status-card.active {
+        transform: translateY(-4px);
+        box-shadow: var(--shadow);
+    }
+
+    .status-card.active .status-image img {
+        transform: scale(1.06);
+    }
+
+    .status-card.active .status-info p {
+        max-height: 180px;
+        opacity: 1;
+        margin-top: 10px;
+    }
+}

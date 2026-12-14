@@ -1,0 +1,381 @@
+.culture-section {
+    height: auto;
+    padding: 30px 7%;
+}
+
+.culture-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.culture-heading .section-tag {
+    color: #B88646;
+    font-size: .78rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.culture-heading h2 {
+    color: var(--text);
+    font-size: 2.5rem;
+    margin: 12px 0;
+}
+
+.culture-heading h2 span {
+    background: var(--gold);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.culture-heading p {
+    color: var(--muted);
+    font-size: .95rem;
+    line-height: 1.7;
+}
+
+/* IMAGE GRID */
+
+.culture-grid {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 18px;
+}
+
+/* CARD */
+
+.culture-card {
+    position: relative;
+    height: 340px;
+    flex: 1 1 0;
+    overflow: hidden;
+    border-radius: 12px;
+    cursor: pointer;
+    isolation: isolate;
+    background: var(--surface);
+}
+
+/* IMAGE */
+
+.culture-card img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform .6s ease;
+}
+
+/* DARK GRADIENT */
+
+.culture-card::marker {
+    content: "";
+}
+
+.culture-card .culture-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    display: flex;
+    align-items: flex-end;
+    padding: 22px 17px;
+    background: linear-gradient(
+        to top,
+        rgba(15, 10, 7, .85),
+        rgba(15, 10, 7, .15) 45%,
+        transparent 75%
+    );
+
+    opacity: 0;
+    transition: opacity .4s ease;
+}
+
+/* TITLE */
+
+.culture-card h3 {
+    color: #fff;
+    font-size: 1.1rem;
+    font-weight: 600;
+    transform: translateY(15px);
+    transition: transform .4s ease;
+}
+
+/* L-SHAPED CORNERS */
+
+.culture-card::before,
+.culture-card::after {
+    content: "";
+    position: absolute;
+    z-index: 2;
+    width: 45px;
+    height: 45px;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity .35s ease,
+                width .4s ease,
+                height .4s ease;
+}
+
+.culture-card::before {
+    top: 13px;
+    left: 13px;
+    border-top: 2px solid #E4B66B;
+    border-left: 2px solid #E4B66B;
+}
+
+.culture-card::after {
+    bottom: 13px;
+    right: 13px;
+    border-bottom: 2px solid #E4B66B;
+    border-right: 2px solid #E4B66B;
+}
+
+/* ACTIVE / HOVER */
+
+.culture-card:hover img,
+.culture-card.active img,
+.culture-card:focus-visible img {
+    transform: scale(1.08);
+}
+
+.culture-card:hover .culture-overlay,
+.culture-card.active .culture-overlay,
+.culture-card:focus-visible .culture-overlay {
+    opacity: 1;
+}
+
+.culture-card:hover h3,
+.culture-card.active h3,
+.culture-card:focus-visible h3 {
+    transform: translateY(0);
+}
+
+.culture-card:hover::before,
+.culture-card:hover::after,
+.culture-card.active::before,
+.culture-card.active::after,
+.culture-card:focus-visible::before,
+.culture-card:focus-visible::after {
+    opacity: 1;
+    width: 65px;
+    height: 65px;
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+    .culture-section {
+        padding: 75px 5%;
+    }
+
+    .culture-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .culture-card {
+        height: 300px;
+    }
+}
+
+/* MOBILE: TWO COLUMNS */
+
+@media (max-width: 650px) {
+    .culture-section {
+        padding: 30px 5%;
+    }
+
+    .culture-heading {
+        margin-bottom: 30px;
+    }
+
+    .culture-heading h2 {
+        font-size: 1.5rem;
+    }
+
+    .culture-heading p {
+        font-size: .8rem;
+    }
+
+    .culture-grid {
+        display:flex;
+        flex-wrap: wrap;
+        gap:12px;
+        justify-content: center;
+    }
+    .culture-grid .culture-card:last-child {
+        flex: 0 0 calc(100% - 9px);
+        height:230px;
+    }
+    .culture-card {
+        height: 230px;
+        border-radius: 9px;
+        flex: 0 0 calc(50% - 9px);
+    }
+ }
+
+    .culture-card .culture-overlay {
+        padding: 15px 11px;
+    }
+
+    .culture-card h3 {
+        font-size: .9rem;
+    }
+
+    .culture-card::before,
+    .culture-card::after {
+        width: 30px;
+        height: 30px;
+    }
+
+    .culture-card:hover::before,
+    .culture-card:hover::after,
+    .culture-card.active::before,
+    .culture-card.active::after,
+    .culture-card:focus-visible::before,
+    .culture-card:focus-visible::after {
+        width: 42px;
+        height: 42px;
+    }
+
+
+/* SMALL MOBILE */
+
+@media (max-width: 380px) {
+    .culture-card {
+        height: 195px;
+    }
+
+    .culture-card h3 {
+        font-size: .82rem;
+    }
+}
+
+/* TOUCH DEVICE HOVER FIX */
+
+@media (hover: none) {
+    .culture-card:hover img {
+        transform: none;
+    }
+
+    .culture-card:hover .culture-overlay {
+        opacity: 0;
+    }
+
+    .culture-card:hover h3 {
+        transform: translateY(15px);
+    }
+
+    .culture-card:hover::before,
+    .culture-card:hover::after {
+        opacity: 0;
+    }
+
+    .culture-card.active img {
+        transform: scale(1.08);
+    }
+
+    .culture-card.active .culture-overlay {
+        opacity: 1;
+    }
+
+    .culture-card.active h3 {
+        transform: translateY(0);
+    }
+
+    .culture-card.active::before,
+    .culture-card.active::after {
+        opacity: 1;
+    }
+}
+
+
+/* CELEBRATIONS */
+
+.celebration-section {
+    padding: 75px 5%;
+    background: var(--bg);
+    text-align: center;
+}
+
+/* HEADING */
+
+.celebration-heading {
+    margin-bottom: 30px;
+}
+
+.section-eyebrow {
+    color: var(--muted);
+    font-size: 0.72rem;
+    letter-spacing: 3px;
+    font-weight: 600;
+}
+
+.celebration-heading h2 {
+    color: var(--text);
+    font: 500 clamp(2rem, 4vw, 3rem) Georgia, serif;
+    margin: 12px 0;
+}
+
+.celebration-heading p {
+    color: var(--muted);
+    font-size: 0.95rem;
+    margin: 0;
+}
+
+.heading-line {
+    width: 55px;
+    height: 2px;
+    background: var(--gold);
+    margin: 18px auto 0;
+}
+
+/* FLIPBOOK */
+.album-wrapper {
+    width: 85%;
+    max-width: 1050px;
+    margin: 0 auto;
+}
+
+.album-wrapper iframe {
+    display: block;
+    width: 100%;
+    height: 620px;
+    border: none;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .celebration-section {
+        padding: 55px 3%;
+    }
+
+    .celebration-heading {
+        margin-bottom: 20px;
+    }
+
+    .section-eyebrow {
+        font-size: 0.62rem;
+    }
+
+    .celebration-heading h2 {
+        font-size: 1.9rem;
+    }
+
+    .celebration-heading p {
+        font-size: 0.85rem;
+    }
+    .album-wrapper {
+        width: 100%;
+    }
+    .album-wrapper iframe {
+        height: 600px;
+    }
+}
+
+@media (max-width: 380px) {
+    .album-wrapper iframe {
+        height: 400px;
+    }
+}

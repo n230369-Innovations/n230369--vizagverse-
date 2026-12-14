@@ -1,0 +1,878 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore Visakhapatnam — beaches,heritage, port, food and culture.">
+    <meta name="theme-color" content="#38271F">
+    <title>VizagVerse | City of Destiny</title>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <!-- Swiper -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <!-- CSS -->
+    <link rel="stylesheet" href="format.css">
+    <link rel="stylesheet" href="css/hero.css">
+    <link rel="stylesheet" href="css/facts.css">
+    <link rel="stylesheet" href="css/status.css">
+    <link rel="stylesheet" href="css/culture.css">
+    <link rel="stylesheet" href="css/port.css">
+    <link rel="stylesheet" href="css/places.css">
+    <link rel="stylesheet" href="css/food.css">
+    <link rel="stylesheet" href="css/trip.css">
+    <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+
+    <!-- MARQUEE -->
+    <div class="marq">
+        <div class="marq-track">
+            <div class="marq-group">
+                <span>VISAKHAPATNAM — THE CITY OF DESTINY ♡ </span>
+                <span>EXPLORE ITS BEAUTY, CULTURE AND HERITAGE ❤</span>
+            </div>
+            <div class="marq-group" aria-hidden="true">
+                <span>VISAKHAPATNAM — THE CITY OF DESTINY ♡</span>
+                <span>EXPLORE ITS BEAUTY, CULTURE AND HERITAGE ❤</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- HEADER -->
+    <header id="header">
+
+        <a href="#home" class="logo">
+            <span class="logo-main">VIZAG</span>
+            <span class="logo-accent">VERSE.</span>
+        </a>
+        <!-- NAVIGATION -->
+        <div class="navcontainer" id="navcontainer">
+            <nav id="navbar">
+                <a href="#home" class="active">Home</a>
+                <a href="#Facts">Facts</a>
+                <a href="#Status">Status</a>
+                <a href="#Culture">Culture</a>
+                <a href="#Celebrations">Celebrations</a>
+                <a href="#Port">Port</a>
+                <a href="#Places">Places</a>
+                <a href="#Food">Food</a>
+                <a href="#Travel">Travel Guide</a>
+                <a href="#Contact">Contact</a>
+            </nav>
+        </div>
+
+        <!-- theme+humburger-->
+        <div class="head-actions">
+            <button id="themeBtn" class="icon-btn"
+                aria-label="Switch to dark theme" title="Toggle theme">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+            <button id="menuBtn" class="icon-btn menu-btn" aria-label="Toggle navigation"
+                aria-expanded="false">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+                
+        </div>
+    </header>
+    <!-- MAIN CONTENT -->
+    <main>
+        <!-- hero -->
+        <section id="home" class="hero">
+            <div class="hero-slide" id="heroSlide">
+                <div class="hero-content">
+                    <span id="heroTag"></span>
+                    <h1 id="heroTitle"></h1>
+                    <p id="heroDesc"></p>
+                    <a href="#Places" class="hero-btn">
+                        Explore More
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-dots" id="heroDots"></div>
+            <div class="hero-counter">
+                <span id="slideCurrent">01</span> / 03
+            </div>
+        </section>
+        <!-- facts -->
+        <section id="Facts" class="facts-section">
+            <h2>Interesting About <span>Vizag</span></h2>
+            <!-- Notable Personalities -->
+            <div class="personality-area">
+                <h3>Notable Personalities</h3>
+                <div class="swipe-hint">
+                    <span>Swipe to explore</span>
+                </div>
+                <div class="personality-list">
+                    <div class="person-card">
+                        <img src="assets/person1.webp" alt="Person 1">
+                        <div class="person-info">
+                            <h4>Devika Rani</h4>
+                            <p>Indian actress — widely regarded as the First Lady of Indian Cinema. Born in Visakhapatnam.</p>
+                        </div>
+                    </div>
+                    <div class="person-card">
+                        <img src="assets/person2.webp" alt="Person 2">
+                        <div class="person-info">
+                            <h4>Sobha Naidu</h4>
+                            <p>Renowned Kuchipudi dancer and choreographer. Born in Visakhapatnam; recipient of the Padma Shri.</p>
+                        </div>
+                    </div>
+                    <div class="person-card">
+                        <img src="assets/person3.webp" alt="Person 3">
+                        <div class="person-info">
+                            <h4>Tenneti Viswanadham</h4>
+                            <p>Freedom fighter and politician who played an important role in Vizag's public life.</p>
+                        </div>
+                    </div>
+                    <div class="person-card">
+                        <img src="assets/person4.webp" alt="Person 4">
+                        <div class="person-info">
+                            <h4>Jyothi Yarraji</h4>
+                            <p>Indian hurdler from Visakhapatnam and national record holder in the 100m hurdles.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Interesting Facts -->
+            <div class="facts-area">
+                <h3>Did You Know?</h3>
+                <div class="facts-list">
+                    <div class="fact-card">
+                        <i class="fa-solid fa-water"></i>
+                        <div>
+                            <h4>Natural Harbour</h4>
+                            <p>Vizag is home to one of India's major natural harbours.</p>
+                        </div>
+                    </div>
+                    <div class="fact-card">
+                        <i class="fa-solid fa-mountain-sun"></i>
+                        <div>
+                            <h4>Eastern Ghats</h4>
+                            <p>The city lies between the Eastern Ghats and Bay of Bengal.</p>
+                        </div>
+                    </div>
+                    <div class="fact-card">
+                        <i class="fa-solid fa-ship"></i>
+                        <div>
+                            <h4>Submarine Museum</h4>
+                            <p>INS Kursura is a submarine museum located on RK Beach.</p>
+                        </div>
+                    </div>
+                    <div class="fact-card">
+                        <i class="fa-solid fa-city"></i>
+                        <div>
+                            <h4>City of Destiny</h4>
+                            <p>Visakhapatnam is popularly known as the City of Destiny.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Status -->      
+        <section id="Status" class="status-section">
+            <div class="status-heading">
+                <span class="section-tag">VIZAG TODAY</span>
+                <h2>The City <span>In Motion.</span></h2>
+                <p>Industries, infrastructure and enterprises shaping modern Visakhapatnam.</p>
+            </div>
+            <div class="status-flex" id="statusFlex"></div>
+        </section>
+        <!-- culture -->
+        <section id="Culture" class="culture-section">
+            <div class="culture-heading">
+                <span class="section-tag">ROOTS & TRADITIONS</span>
+                <h2>Culture <span>&</span> Heritage</h2>
+                <p>
+                    Discover the traditions, history and people
+                    that make Visakhapatnam unique.
+                </p>
+            </div>
+            <div class="culture-grid" id="cultureGrid">
+                <!-- Cards generated through JavaScript -->
+            </div>
+        </section>
+        
+        <!-- celebrating days -->        
+        <section id="Celebrations" class="celebration-section">
+            <div class="celebration-heading">
+                <span class="section-eyebrow">VIZAGVERSE PRESENTS</span>
+                <h2>Celebrations of Vizag</h2>
+                <p>Every celebration tells a story.</p>
+                <div class="heading-line"></div>
+            </div>
+            <div class="album-wrapper">
+                <iframe
+                    src="https://heyzine.com/flip-book/8e8bc81213.html"
+                    title="Celebrations of Vizag"
+                    allowfullscreen
+                    allow="autoplay; fullscreen; clipboard-write"
+                    scrolling="no">
+                </iframe>
+            </div>
+        </section>
+
+        <!-- port -->
+        <section id="Port" class="port-section">
+            <div class="heading">
+                <span class="section-tag">VIZAG IN THE ROLE OF</span>
+                <h2>Port <span>&</span> Harbour</h2>
+            </div>
+            <div class="port-container">
+                <!-- LEFT CONTENT -->
+                <div class="port-text">
+                    <h3>Gateway to the World</h3>
+                    <p>
+                        Vizag is one of India's imp maritime
+                        cities, connecting the country with global trade
+                        through its coastline and harbour.
+                    </p>
+                    <div class="port-info">
+                        <h4><span class="mark">✓</span>Commercial Port</h4>
+                        <p>
+                            Facilitates cargo transportation, imports,
+                            exports and international trade.
+                        </p>
+                    </div>
+                    <div class="port-info">
+                        <h4><span class="mark">✓</span>Fishing Harbour</h4>
+                        <p>
+                            Supports fishing communities, seafood markets
+                            and traditional coastal livelihoods.
+                        </p>
+                    </div>
+                    <div class="port-info">
+                        <h4><span class="mark">✓</span>Shipbuilding & Industry</h4>
+                        <p>
+                            Contributes to shipbuilding, ship repair
+                            and maritime engineering.
+                        </p>
+                    </div>
+                    <div class="port-info">
+                        <h4><span class="mark">✓</span>Coastal Economy</h4>
+                        <p>
+                            Connects people, businesses and industries
+                            through the opportunities offered by the sea.
+                        </p>
+                    </div>
+                </div>
+                <!-- RIGHT IMAGE GALLERY -->
+                <div class="port-gallery">
+                    <div class="port-item item1">
+                        <img src="assets/portt.jpeg" alt="Commercial Port">
+                    </div>
+                    <div class="port-item item2">
+                        <img src="assets/fish.jpeg" alt="Fishing Harbour">
+                    </div>
+                    <div class="port-item item3">
+                        <img src="assets/shipy.jpeg" alt="Shipbuilding Industry">
+                    </div>
+                    <div class="port-item item4">
+                        <img src="assets/kk.png" alt="Vizag Coastal Life">
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="Places" class="places-section">
+            <!-- MAIN HEADING -->
+            <div class="places-heading">
+                <span class="section-tag">DISCOVER THE CITY</span>
+                <h2>Explore <span>Vizag</span></h2>
+                <p>From golden beaches to scenic hills, discover the beauty of Vizag.</p>
+            </div>
+
+
+            <!-- 01. BEACHES & COASTLINES -->
+            <div class="place-category">
+
+                <div class="category-heading">
+                    <span class="category-tag">01 / COASTAL BEAUTY</span>
+                    <h3>Beaches & Coastlines</h3>
+                </div>
+
+                <div class="place-slider">
+
+                    <button class="place-prev" aria-label="Previous beaches">
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </button>
+
+                    <div class="swiper place-swiper">
+                        <div class="swiper-wrapper">
+
+                            <div class="swiper-slide">
+                                <div class="place-card">
+                                    <img src="assets/RKbeach.jpeg" alt="RK Beach">
+                                    <h4>RK Beach</h4>
+                                </div>
+                            </div>
+
+                            <div class="swiper-slide">
+                                <div class="place-card">
+                                    <img src="assets/yarada-beach.jpeg" alt="Yarada Beach">
+                                    <h4>Yarada Beach</h4>
+                                </div>
+                            </div>
+
+                            <div class="swiper-slide">
+                                <div class="place-card">
+                                    <img src="assets/rushikonda.jpeg" alt="Rushikonda Beach">
+                                    <h4>Rushikonda Beach</h4>
+                                </div>
+                            </div>
+
+                            <div class="swiper-slide">
+                                <div class="place-card">
+                                    <img src="assets/bheemili-beach.jpeg" alt="Bheemili Beach">
+                                    <h4>Bheemili Beach</h4>
+                                </div>
+                            </div>
+
+                            <div class="swiper-slide">
+                                <div class="place-card">
+                                    <img src="assets/sagar-nagar.jpeg" alt="Sagar Nagar">
+                                    <h4>Sagar Nagar</h4>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="place-next" aria-label="Next beaches">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+
+                </div>
+            </div>
+
+
+            <!-- 02. HILLS & VIEWPOINTS -->
+            <div class="place-category">
+
+                <div class="category-heading">
+                    <span class="category-tag">02 / SCENIC HEIGHTS</span>
+                    <h3>Hills & Viewpoints</h3>
+                </div>
+
+                <div class="place-slider">
+
+                    <button class="place-prev" aria-label="Previous viewpoints">
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </button>
+
+                    <div class="swiper place-swiper">
+                        <div class="swiper-wrapper">
+
+                            <div class="swiper-slide">
+                                <div class="place-card">
+                                    <img src="assets/kailasagiri.jpg" alt="Kailasagiri">
+                                    <h4>Kailasagiri</h4>
+                                </div>
+                            </div>
+
+                            <div class="swiper-slide">
+                                <div class="place-card">
+                                    <img src="assets/dol.jpeg" alt="Dolphin's Nose">
+                                    <h4>Dolphin's Nose</h4>
+                                </div>
+                            </div>
+
+                            <div class="swiper-slide">
+                                <div class="place-card">
+                                    <img src="assets/tenneti.jpeg" alt="Tenneti Park">
+                                    <h4>Tenneti Park</h4>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <button class="place-next" aria-label="Next viewpoints">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+
+                </div>
+            </div>
+
+
+            <!-- 03. NATURE & ADVENTURE -->
+            <div class="place-category">
+
+                <div class="category-heading">
+                    <span class="category-tag">03 / NATURE & ADVENTURE</span>
+                    <h3>Nature & Adventure</h3>
+                </div>
+
+                <div class="place-slider">
+
+                    <button class="place-prev" aria-label="Previous nature places">
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </button>
+
+                    <div class="swiper place-swiper">
+                        <div class="swiper-wrapper">
+
+                            <div class="swiper-slide">
+                                <div class="place-card">
+                                    <img src="assets/borraCaves.jpeg" alt="Borra Caves">
+                                    <h4>Borra Caves</h4>
+                                </div>
+                            </div>
+
+                            <div class="swiper-slide">
+                                <div class="place-card">
+                                    <img src="assets/katiki-waterfalls.jpeg" alt="Katiki Waterfalls">
+                                    <h4>Katiki Waterfalls</h4>
+                                </div>
+                            </div>
+
+                            <div class="swiper-slide">
+                                <div class="place-card">
+                                    <img src="assets/kambalakonda.jpeg" alt="Kambalakonda">
+                                    <h4>Kambalakonda</h4>
+                                </div>
+                            </div>
+
+                            <div class="swiper-slide">
+                                <div class="place-card">
+                                    <img src="assets/araku.jpeg" alt="Araku Valley">
+                                    <h4>Araku Valley</h4>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <button class="place-next" aria-label="Next nature places">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+
+                </div>
+            </div>
+
+
+            <!-- 04. SPIRITUAL PLACES -->
+            <div class="place-category">
+
+                <div class="category-heading">
+                    <span class="category-tag">04 / SPIRITUAL JOURNEYS</span>
+                    <h3>Spiritual Places</h3>
+                </div>
+
+                <div class="place-slider">
+
+                    <button class="place-prev" aria-label="Previous spiritual places">
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </button>
+
+                    <div class="swiper place-swiper">
+                        <div class="swiper-wrapper">
+
+                            <div class="swiper-slide">
+                                <div class="place-card">
+                                    <img src="assets/simha.jpeg" alt="Simhachalam Temple">
+                                    <h4>Simhachalam Temple</h4>
+                                </div>
+                            </div>
+
+                            <div class="swiper-slide">
+                                <div class="place-card">
+                                    <img src="assets/kml.jpeg" alt="Kanaka Mahalakshmi Temple">
+                                    <h4>Kanaka Mahalakshmi Temple</h4>
+                                </div>
+                            </div>
+
+                            <div class="swiper-slide">
+                                <div class="place-card">
+                                    <img src="assets/kali.jpeg" alt="Kali Temple">
+                                    <h4>Kali Temple</h4>
+                                </div>
+                            </div>
+
+                            <div class="swiper-slide">
+                                <div class="place-card">
+                                    <img src="assets/appikonda.jpeg" alt="Appikonda">
+                                    <h4>Appikonda</h4>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <button class="place-next" aria-label="Next spiritual places">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+
+                </div>
+            </div>
+
+
+            <!-- 05. MUSEUMS & HERITAGE -->
+            <div class="place-category">
+
+                <div class="category-heading">
+                    <span class="category-tag">05 / HISTORY & HERITAGE</span>
+                    <h3>Museums & Heritage</h3>
+                </div>
+
+                <div class="place-slider">
+
+                    <button class="place-prev" aria-label="Previous heritage places">
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </button>
+
+                    <div class="swiper place-swiper">
+                        <div class="swiper-wrapper">
+
+                            <div class="swiper-slide">
+                                <div class="place-card">
+                                    <img src="assets/InsKursura.jpeg" alt="INS Kursura Museum">
+                                    <h4>INS Kursura Museum</h4>
+                                </div>
+                            </div>
+
+                            <div class="swiper-slide">
+                                <div class="place-card">
+                                    <img src="assets/TU142.jpeg" alt="TU-142 Aircraft Museum">
+                                    <h4>TU-142 Aircraft Museum</h4>
+                                </div>
+                            </div>
+
+                            <div class="swiper-slide">
+                                <div class="place-card">
+                                    <img src="assets/dutchCemetery.jpeg" alt="Dutch Cemetery">
+                                    <h4>Dutch Cemetery</h4>
+                                </div>
+                            </div>
+
+                            <div class="swiper-slide">
+                                <div class="place-card">
+                                    <img src="assets/bheem.jpeg" alt="Bheemili Heritage">
+                                    <h4>Bheemili Heritage</h4>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="place-next" aria-label="Next heritage places">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+
+                </div>
+            </div>
+
+            <!-- 06. PARKS & FAMILY ATTRACTIONS -->
+            <div class="place-category">
+
+                <div class="category-heading">
+                    <span class="category-tag">06 / LEISURE & RECREATION</span>
+                    <h3>Parks & Family Attractions</h3>
+                </div>
+
+                <div class="place-slider">
+
+                    <button class="place-prev" aria-label="Previous parks">
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </button>
+
+                    <div class="swiper place-swiper">
+                        <div class="swiper-wrapper">
+
+                            <div class="swiper-slide">
+                                <div class="place-card">
+                                    <img src="assets/vuda.jpeg" alt="VUDA Park">
+                                    <h4>VUDA Park</h4>
+                                </div>
+                            </div>
+
+                            <div class="swiper-slide">
+                                <div class="place-card">
+                                    <img src="assets/zoo.jpeg" alt="Zoological Park">
+                                    <h4>Zoological Park</h4>
+                                </div>
+                            </div>
+
+                            <div class="swiper-slide">
+                                <div class="place-card">
+                                    <img src="assets/md.jpeg" alt="Matsyadarshini Aquarium">
+                                    <h4>Matsyadarshini Aquarium</h4>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <button class="place-next" aria-label="Next parks">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+
+                </div>
+            </div>
+
+        </section>
+<!-- Food -->
+        
+        <section id="Food" class="food-section">
+
+            <div class="food-heading">
+                <span class="section-tag">A TASTE OF THE COAST</span>
+                <h2>Flavours of <span>Vizag</span></h2>
+                <p>Discover the delicious side of our city.</p>
+            </div>
+
+            <div class="food-slider">
+
+                <div class="food-track">
+
+                    <!-- ORIGINAL CARDS -->
+
+                    <div class="food-card">
+                        <img src="assets/fishpulusu.jpeg" alt="Fish Pulusu">
+                        <h3>Fish Pulusu</h3>
+                    </div>
+
+                    <div class="food-card">
+                        <img src="assets/prawns.jpeg" alt="Prawn Fry">
+                        <h3>Prawn Fry</h3>
+                    </div>
+
+                    <div class="food-card">
+                        <img src="assets/crab.jpeg" alt="Crab Curry">
+                        <h3>Crab Curry</h3>
+                    </div>
+
+                    <div class="food-card">
+                        <img src="assets/andhra-meals.jpeg" alt="Andhra Meals">
+                        <h3>Andhra Meals</h3>
+                    </div>
+
+                     <div class="food-card">
+                        <img src="assets/streetfood.jpg" alt="Street Food">
+                        <h3>Street Food</h3>
+                    </div>
+
+                    <div class="food-card">
+                        <img src="assets/pesarattu.jpeg" alt="Pesarattu">
+                        <h3>Pesarattu</h3>
+                    </div>
+
+                    <div class="food-card">
+                        <img src="assets/punugulu.jpeg" alt="Punugulu">
+                        <h3>Punugulu</h3>
+                    </div>
+
+                    <div class="food-card">
+                        <img src="assets/mirchi-bajji.jpeg" alt="Mirchi Bajji">
+                        <h3>Mirchi Bajji</h3>
+                    </div>
+
+                    <div class="food-card">
+                        <img src="assets/putharekulu.jpeg" alt="Pootharekulu">
+                        <h3>Pootharekulu</h3>
+                    </div>
+
+                    <div class="food-card">
+                        <img src="assets/areselu.jpeg" alt="Ariselu">
+                        <h3>Ariselu</h3>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+    <!-- Travel Guide -->          
+        <section id="Travel" class="travel-section">
+            <div class="travel-heading">
+                <span class="section-tag">DISCOVER THE CITY</span>
+                <h2>Your Travel <span>Guide</span></h2>
+                <p>Explore Vizag, one experience at a time.</p>
+            </div>
+            <div class="travel-container">
+                <!-- LEFT-side: GOOGLE MAP -->
+                <div class="travel-map">
+                    <iframe
+                        src="https://www.google.com/maps?q=Visakhapatnam,Andhra%20Pradesh&output=embed"
+                        title="Map of Visakhapatnam"
+                        loading="lazy"
+                        allowfullscreen
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+                <!-- RIGHT-side: TRIP PLANNER -->
+                <div class="trip-planner">
+                    <div class="planner-heading">
+                        <span class="planner-icon">
+                            <i class="fa-solid fa-route"></i>
+                        </span>
+                        <div>
+                            <span class="planner-tag">MAKE AN EXPERIENCE</span>
+                            <h3>Plan Your Trip</h3>
+                        </div>
+                    </div>
+                    <div class="planner-field">
+                        <label for="tripDays">Duration</label>
+                        <select id="tripDays">
+                            <option value="1">1 Day</option>
+                            <option value="2">2 Days</option>
+                            <option value="3">3 Days</option>
+                        </select>
+                    </div>
+                    <div class="planner-field">
+                        <label>What would you like to explore?</label>
+                        <div class="interest-options">
+                            <label>
+                                <input type="checkbox" value="beaches" name="interest" checked>
+                                <span>Beaches</span>
+                            </label>
+
+                            <label>
+                                <input type="checkbox" value="nature" name="interest">
+                                <span>Nature & Hills</span>
+                            </label>
+
+                            <label>
+                                <input type="checkbox" value="heritage" name="interest">
+                                <span>Heritage</span>
+                            </label>
+
+                            <label>
+                                <input type="checkbox" value="family" name="interest">
+                                <span>Family & Leisure</span>
+                            </label>
+
+                            <label>
+                                <input type="checkbox" value="food" name="interest">
+                                <span>Local Food</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="planner-field">
+                        <label for="tripPace">Travel pace</label>
+                        <select id="tripPace">
+                            <option value="relaxed">Relaxed - fewer places</option>
+                            <option value="balanced" selected>Balanced - a little of everything</option>
+                            <option value="packed">Explore more - busy schedule</option>
+                        </select>
+                    </div>
+
+                    <button type="button" id="planTripBtn" class="plan-trip-btn">
+                        Plan My Trip
+                        <i class="fa-solid fa-angles-right"></i>
+                    </button>
+                    <p class="planner-note">
+                        <i class="fa-regular fa-lightbulb"></i>
+                        Your Vizag journey starts here.
+                    </p>
+
+                </div>
+            </div>
+            <!-- GENERATED schedule -->
+            <div class="itinerary-section" id="itinerarySection" hidden>
+                <div class="itinerary-heading">
+                    <div>
+                        <span class="planner-tag">YOUR PERSONAL ITINERARY</span>
+                        <h3>Your Vizag Journey</h3>
+                    </div>
+                    <button type="button" id="resetTripBtn" class="reset-trip-btn">
+                        <i class="fa-solid fa-rotate-left"></i> 
+                    </button>
+                </div>
+                <div id="itineraryOutput" class="itinerary-output"></div>
+            </div>
+        </section>
+<!-- contact form -->
+        <section id="Contact" class="contact-section">
+            <div class="contact-heading">
+                <span class="section-tag">A NOTE FROM YOU</span>
+                <h2>Share Your <span>Experience</span></h2>
+                <p>
+                    Have you explored Vizag or enjoyed discovering it through
+                    VizagVerse? We'd love to hear your experience.
+                </p>
+            </div>
+
+            <div class="contact-container">
+
+                <div class="contact-info">
+                    <span class="contact-label">YOUR THOUGHTS MATTER</span>
+                    <h3>Every experience tells a story.</h3>
+                    <p>
+                        Whether it's a memory from Vizag or your experience
+                        exploring this website, share it with us.
+                    </p>
+                    <div class="contact-note">
+                        <i class="fa-regular fa-envelope"></i>
+                        <span>We'd love to hear from you.</span>
+                    </div>
+                </div>
+
+                <form id="feedbackForm" class="contact-form">
+
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name"
+                            placeholder="Enter your name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email"
+                            placeholder="Enter your email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="experienceType">What would you like to share?</label>
+                        <select id="experienceType" required>
+                            <option value="" disabled selected>Select an option</option>
+                            <option value="My experience in Vizag">
+                                My experience in Vizag
+                            </option>
+                            <option value="My experience with VizagVerse">
+                                My experience with VizagVerse
+                            </option>
+                            <option value="Both">
+                                Both
+                            </option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea id="message"
+                            placeholder="Share your experience with us..."
+                            rows="5" required></textarea>
+                    </div>
+
+                    <button type="submit" class="contact-submit">
+                        Share My Experience
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <span>© 2026 <span id="footxt">VizagVerse</span></span>
+         <h4>Where the sea meets stories.</h4> 
+         <span> Built with ♡ <i style="font-family: 'Times New Roman', Times, serif;">by Digital Dynamic.</i>.</span>
+    </footer>
+    <button id="topBtn" title="Go to top"><i class="fa-solid fa-angles-up"></i></i></button>
+    <!-- Swiper -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!-- JS -->
+     <script src="script.js"></script>
+    <script src="js/hero.js"></script>
+    <script src="js/facts.js"></script>
+    <script src="js/status.js"></script>
+    <script src="js/culture.js"></script>
+    <script src="js/places.js"></script>
+    <script src="js/trip.js"></script>
+     <script src="js/contact.js"></script>
+</body>
+</html>
