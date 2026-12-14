@@ -8,6 +8,8 @@
     <title>VizagVerse | City of Destiny</title>
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <!-- AOS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet"> 
     <!-- Swiper -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
     <!-- CSS -->
@@ -36,11 +38,10 @@
                 <span>EXPLORE ITS BEAUTY, CULTURE AND HERITAGE ❤</span>
             </div>
         </div>
-    </div>
+    </div> 
 
     <!-- HEADER -->
     <header id="header">
-
         <a href="#home" class="logo">
             <span class="logo-main">VIZAG</span>
             <span class="logo-accent">VERSE.</span>
@@ -79,13 +80,15 @@
         <!-- hero -->
         <section id="home" class="hero">
             <div class="hero-slide" id="heroSlide">
-                <div class="hero-content">
-                    <span id="heroTag"></span>
-                    <h1 id="heroTitle"></h1>
+                <div class="hero-content" data-aos="fade-up">
+                    <span id="heroTag" data-aos="fade-up"></span>
+                    <h1 id="heroTitle" data-aos="fade-up"></h1>
                     <p id="heroDesc"></p>
-                    <a href="#Places" class="hero-btn">
-                        Explore More
+                    <a href="#Places" class="hero-btn"  data-aos="zoom-in">
+                        <span>
+                            Explore More
                         <i class="fa-solid fa-arrow-right"></i>
+                        </span>
                     </a>
                 </div>
             </div>
@@ -95,27 +98,27 @@
             </div>
         </section>
         <!-- facts -->
-        <section id="Facts" class="facts-section">
-            <h2>Interesting About <span>Vizag</span></h2>
+        <section id="Facts" class="facts-section" data-aos="fade-up">
+            <h2 data-aos="fade-down">Interesting About <span>Vizag</span></h2>
             <!-- Notable Personalities -->
             <div class="personality-area">
-                <h3>Notable Personalities</h3>
+                <h3 data-aos="fade-up">Notable Personalities</h3>
                 <div class="swipe-hint">
                     <span>Swipe to explore</span>
                 </div>
-                <div class="personality-list">
-                    <div class="person-card">
-                        <img src="assets/person1.webp" alt="Person 1">
-                        <div class="person-info">
-                            <h4>Devika Rani</h4>
-                            <p>Indian actress — widely regarded as the First Lady of Indian Cinema. Born in Visakhapatnam.</p>
-                        </div>
-                    </div>
+                <div class="personality-list" data-aos="fade-up">
                     <div class="person-card">
                         <img src="assets/person2.webp" alt="Person 2">
                         <div class="person-info">
                             <h4>Sobha Naidu</h4>
                             <p>Renowned Kuchipudi dancer and choreographer. Born in Visakhapatnam; recipient of the Padma Shri.</p>
+                        </div>
+                    </div>
+                    <div class="person-card">
+                        <img src="assets/person1.webp" alt="Person 1">
+                        <div class="person-info">
+                            <h4>Devika Rani</h4>
+                            <p>Indian actress — widely regarded as the First Lady of Indian Cinema. Born in Visakhapatnam.</p>
                         </div>
                     </div>
                     <div class="person-card">
@@ -135,31 +138,31 @@
                 </div>
             </div>
             <!-- Interesting Facts -->
-            <div class="facts-area">
-                <h3>Did You Know?</h3>
+            <div class="facts-area" data-aos="fade-up">
+                <h3 data-aos="fade-down">Did You Know?</h3>
                 <div class="facts-list">
-                    <div class="fact-card">
+                    <div class="fact-card" data-aos="fade-up">
                         <i class="fa-solid fa-water"></i>
                         <div>
                             <h4>Natural Harbour</h4>
                             <p>Vizag is home to one of India's major natural harbours.</p>
                         </div>
                     </div>
-                    <div class="fact-card">
+                    <div class="fact-card" data-aos="fade-up">
                         <i class="fa-solid fa-mountain-sun"></i>
                         <div>
                             <h4>Eastern Ghats</h4>
                             <p>The city lies between the Eastern Ghats and Bay of Bengal.</p>
                         </div>
                     </div>
-                    <div class="fact-card">
+                    <div class="fact-card" data-aos="fade-up">
                         <i class="fa-solid fa-ship"></i>
                         <div>
                             <h4>Submarine Museum</h4>
                             <p>INS Kursura is a submarine museum located on RK Beach.</p>
                         </div>
                     </div>
-                    <div class="fact-card">
+                    <div class="fact-card" data-aos="fade-up">
                         <i class="fa-solid fa-city"></i>
                         <div>
                             <h4>City of Destiny</h4>
@@ -170,17 +173,17 @@
             </div>
         </section>
         <!-- Status -->      
-        <section id="Status" class="status-section">
-            <div class="status-heading">
+        <section id="Status" class="status-section" data-aos="fade-up">
+            <div class="status-heading" data-aos="fade-down">
                 <span class="section-tag">VIZAG TODAY</span>
                 <h2>The City <span>In Motion.</span></h2>
                 <p>Industries, infrastructure and enterprises shaping modern Visakhapatnam.</p>
             </div>
-            <div class="status-flex" id="statusFlex"></div>
+            <div class="status-flex" id="statusFlex" data-aos="zoom-in"></div>
         </section>
         <!-- culture -->
-        <section id="Culture" class="culture-section">
-            <div class="culture-heading">
+        <section id="Culture" class="culture-section" data-aos="fade-up">
+            <div class="culture-heading" data-aos="fade-down">
                 <span class="section-tag">ROOTS & TRADITIONS</span>
                 <h2>Culture <span>&</span> Heritage</h2>
                 <p>
@@ -188,20 +191,20 @@
                     that make Visakhapatnam unique.
                 </p>
             </div>
-            <div class="culture-grid" id="cultureGrid">
+            <div class="culture-grid" id="cultureGrid" data-aos="zoom-in-up">
                 <!-- Cards generated through JavaScript -->
             </div>
         </section>
         
         <!-- celebrating days -->        
         <section id="Celebrations" class="celebration-section">
-            <div class="celebration-heading">
+            <div class="celebration-heading" data-aos="fade-down">
                 <span class="section-eyebrow">VIZAGVERSE PRESENTS</span>
-                <h2>Celebrations of Vizag</h2>
+                <h2 data-aos="fade-down">Celebrations of Vizag</h2>
                 <p>Every celebration tells a story.</p>
                 <div class="heading-line"></div>
             </div>
-            <div class="album-wrapper">
+            <div class="album-wrapper" data-aos="flip-down">
                 <iframe
                     src="https://heyzine.com/flip-book/8e8bc81213.html"
                     title="Celebrations of Vizag"
@@ -213,42 +216,42 @@
         </section>
 
         <!-- port -->
-        <section id="Port" class="port-section">
-            <div class="heading">
+        <section id="Port" class="port-section" data-aos="fade-up">
+            <div class="heading" data-aos="fade-down">
                 <span class="section-tag">VIZAG IN THE ROLE OF</span>
                 <h2>Port <span>&</span> Harbour</h2>
             </div>
             <div class="port-container">
                 <!-- LEFT CONTENT -->
-                <div class="port-text">
-                    <h3>Gateway to the World</h3>
+                <div class="port-text" data-aos="fade-up">
+                    <h3 >Gateway to the World</h3>
                     <p>
                         Vizag is one of India's imp maritime
                         cities, connecting the country with global trade
                         through its coastline and harbour.
                     </p>
-                    <div class="port-info">
+                    <div class="port-info" data-aos="fade-up">
                         <h4><span class="mark">✓</span>Commercial Port</h4>
                         <p>
                             Facilitates cargo transportation, imports,
                             exports and international trade.
                         </p>
                     </div>
-                    <div class="port-info">
+                    <div class="port-info" data-aos="fade-up">
                         <h4><span class="mark">✓</span>Fishing Harbour</h4>
                         <p>
                             Supports fishing communities, seafood markets
                             and traditional coastal livelihoods.
                         </p>
                     </div>
-                    <div class="port-info">
+                    <div class="port-info" data-aos="fade-up">
                         <h4><span class="mark">✓</span>Shipbuilding & Industry</h4>
                         <p>
                             Contributes to shipbuilding, ship repair
                             and maritime engineering.
                         </p>
                     </div>
-                    <div class="port-info">
+                    <div class="port-info" data-aos="fade-up">
                         <h4><span class="mark">✓</span>Coastal Economy</h4>
                         <p>
                             Connects people, businesses and industries
@@ -257,25 +260,25 @@
                     </div>
                 </div>
                 <!-- RIGHT IMAGE GALLERY -->
-                <div class="port-gallery">
-                    <div class="port-item item1">
+                <div class="port-gallery" data-aos="zoom-in">
+                    <div class="port-item item1" data-aos="zoom-in">
                         <img src="assets/portt.jpeg" alt="Commercial Port">
                     </div>
-                    <div class="port-item item2">
+                    <div class="port-item item2" data-aos="zoom-in">
                         <img src="assets/fish.jpeg" alt="Fishing Harbour">
                     </div>
-                    <div class="port-item item3">
+                    <div class="port-item item3" data-aos="zoom-in">
                         <img src="assets/shipy.jpeg" alt="Shipbuilding Industry">
                     </div>
-                    <div class="port-item item4">
+                    <div class="port-item item4" data-aos="zoom-in">
                         <img src="assets/kk.png" alt="Vizag Coastal Life">
                     </div>
                 </div>
             </div>
         </section>
-        <section id="Places" class="places-section">
-            <!-- MAIN HEADING -->
-            <div class="places-heading">
+        <section id="Places" class="places-section" data-aos="zoom-in">
+            <!-- HEADING -->
+            <div class="places-heading" data-aos="fade-down">
                 <span class="section-tag">DISCOVER THE CITY</span>
                 <h2>Explore <span>Vizag</span></h2>
                 <p>From golden beaches to scenic hills, discover the beauty of Vizag.</p>
@@ -283,10 +286,10 @@
 
 
             <!-- 01. BEACHES & COASTLINES -->
-            <div class="place-category">
+            <div class="place-category" data-aos="fade-up">
 
-                <div class="category-heading">
-                    <span class="category-tag">01 / COASTAL BEAUTY</span>
+                <div class="category-heading" data-aos="fade-down">
+                    <span class="category-tag" data-aos="fade-up">01 / COASTAL BEAUTY</span>
                     <h3>Beaches & Coastlines</h3>
                 </div>
 
@@ -347,7 +350,7 @@
             <!-- 02. HILLS & VIEWPOINTS -->
             <div class="place-category">
 
-                <div class="category-heading">
+                <div class="category-heading" data-aos="fade-up">
                     <span class="category-tag">02 / SCENIC HEIGHTS</span>
                     <h3>Hills & Viewpoints</h3>
                 </div>
@@ -396,7 +399,7 @@
             <!-- 03. NATURE & ADVENTURE -->
             <div class="place-category">
 
-                <div class="category-heading">
+                <div class="category-heading" data-aos="fade-up">
                     <span class="category-tag">03 / NATURE & ADVENTURE</span>
                     <h3>Nature & Adventure</h3>
                 </div>
@@ -450,7 +453,7 @@
 
 
             <!-- 04. SPIRITUAL PLACES -->
-            <div class="place-category">
+            <div class="place-category" data-aos="fade-up">
 
                 <div class="category-heading">
                     <span class="category-tag">04 / SPIRITUAL JOURNEYS</span>
@@ -506,7 +509,7 @@
 
 
             <!-- 05. MUSEUMS & HERITAGE -->
-            <div class="place-category">
+            <div class="place-category" data-aos="fade-up">
 
                 <div class="category-heading">
                     <span class="category-tag">05 / HISTORY & HERITAGE</span>
@@ -560,7 +563,7 @@
             </div>
 
             <!-- 06. PARKS & FAMILY ATTRACTIONS -->
-            <div class="place-category">
+            <div class="place-category" data-aos="fade-up">
 
                 <div class="category-heading">
                     <span class="category-tag">06 / LEISURE & RECREATION</span>
@@ -610,15 +613,15 @@
         </section>
 <!-- Food -->
         
-        <section id="Food" class="food-section">
+        <section id="Food" class="food-section" data-aos="fade-up">
 
-            <div class="food-heading">
+            <div class="food-heading" data-aos="fade-down">
                 <span class="section-tag">A TASTE OF THE COAST</span>
                 <h2>Flavours of <span>Vizag</span></h2>
                 <p>Discover the delicious side of our city.</p>
             </div>
 
-            <div class="food-slider">
+            <div class="food-slider" data-aos="zoom-in">
 
                 <div class="food-track">
 
@@ -680,15 +683,15 @@
 
         </section>
     <!-- Travel Guide -->          
-        <section id="Travel" class="travel-section">
-            <div class="travel-heading">
+        <section id="Travel" class="travel-section" data-aos="fade-up">
+            <div class="travel-heading" data-aos="fade-down">
                 <span class="section-tag">DISCOVER THE CITY</span>
                 <h2>Your Travel <span>Guide</span></h2>
                 <p>Explore Vizag, one experience at a time.</p>
             </div>
             <div class="travel-container">
                 <!-- LEFT-side: GOOGLE MAP -->
-                <div class="travel-map">
+                <div class="travel-map" data-aos="fade-up">
                     <iframe
                         src="https://www.google.com/maps?q=Visakhapatnam,Andhra%20Pradesh&output=embed"
                         title="Map of Visakhapatnam"
@@ -698,7 +701,7 @@
                     </iframe>
                 </div>
                 <!-- RIGHT-side: TRIP PLANNER -->
-                <div class="trip-planner">
+                <div class="trip-planner" data-aos="fade-up">
                     <div class="planner-heading">
                         <span class="planner-icon">
                             <i class="fa-solid fa-route"></i>
@@ -708,7 +711,7 @@
                             <h3>Plan Your Trip</h3>
                         </div>
                     </div>
-                    <div class="planner-field">
+                    <div class="planner-field" data-aos="fade-up">
                         <label for="tripDays">Duration</label>
                         <select id="tripDays">
                             <option value="1">1 Day</option>
@@ -716,9 +719,9 @@
                             <option value="3">3 Days</option>
                         </select>
                     </div>
-                    <div class="planner-field">
+                    <div class="planner-field" data-aos="fade-up">
                         <label>What would you like to explore?</label>
-                        <div class="interest-options">
+                        <div class="interest-options" data-aos="fade-up">
                             <label>
                                 <input type="checkbox" value="beaches" name="interest" checked>
                                 <span>Beaches</span>
@@ -746,7 +749,7 @@
                         </div>
                     </div>
 
-                    <div class="planner-field">
+                    <div class="planner-field" data-aos="fade-up">
                         <label for="tripPace">Travel pace</label>
                         <select id="tripPace">
                             <option value="relaxed">Relaxed - fewer places</option>
@@ -755,11 +758,11 @@
                         </select>
                     </div>
 
-                    <button type="button" id="planTripBtn" class="plan-trip-btn">
+                    <button type="button" id="planTripBtn" class="plan-trip-btn" data-aos="fade-up">
                         Plan My Trip
                         <i class="fa-solid fa-angles-right"></i>
                     </button>
-                    <p class="planner-note">
+                    <p class="planner-note" data-aos="fade-down">
                         <i class="fa-regular fa-lightbulb"></i>
                         Your Vizag journey starts here.
                     </p>
@@ -781,8 +784,8 @@
             </div>
         </section>
 <!-- contact form -->
-        <section id="Contact" class="contact-section">
-            <div class="contact-heading">
+        <section id="Contact" class="contact-section" data-aos="fade-up">
+            <div class="contact-heading" data-aos="fade-up">
                 <span class="section-tag">A NOTE FROM YOU</span>
                 <h2>Share Your <span>Experience</span></h2>
                 <p>
@@ -791,9 +794,9 @@
                 </p>
             </div>
 
-            <div class="contact-container">
+            <div class="contact-container" data-aos="fade-up">
 
-                <div class="contact-info">
+                <div class="contact-info" data-aos="fade-up">
                     <span class="contact-label">YOUR THOUGHTS MATTER</span>
                     <h3>Every experience tells a story.</h3>
                     <p>
@@ -806,21 +809,21 @@
                     </div>
                 </div>
 
-                <form id="feedbackForm" class="contact-form">
+                <form id="feedbackForm" class="contact-form" data-aos="fade-up">
 
-                    <div class="form-group">
+                    <div class="form-group" data-aos="fade-up">
                         <label for="name">Your Name</label>
                         <input type="text" id="name"
                             placeholder="Enter your name" required>
                     </div>
 
-                    <div class="form-group">
+                    <div class="form-group" data-aos="fade-up">
                         <label for="email">Email Address</label>
                         <input type="email" id="email"
                             placeholder="Enter your email" required>
                     </div>
 
-                    <div class="form-group">
+                    <div class="form-group" data-aos="fade-up">
                         <label for="experienceType">What would you like to share?</label>
                         <select id="experienceType" required>
                             <option value="" disabled selected>Select an option</option>
@@ -836,14 +839,14 @@
                         </select>
                     </div>
 
-                    <div class="form-group">
+                    <div class="form-group" data-aos="fade-up">
                         <label for="message">Your Message</label>
                         <textarea id="message"
                             placeholder="Share your experience with us..."
                             rows="5" required></textarea>
                     </div>
 
-                    <button type="submit" class="contact-submit">
+                    <button type="submit" class="contact-submit" data-aos="fade-up">
                         Share My Experience
                         <i class="fa-solid fa-arrow-right"></i>
                     </button>
@@ -851,7 +854,10 @@
                 </form>
 
             </div>
-
+            <p id="successMessage" class="success-message">
+                    <i class="fa-solid fa-circle-check"></i>
+                Your email draft is ready! Please send it from your email application.
+            </p>
         </section>
 
     </main>
@@ -862,9 +868,14 @@
          <h4>Where the sea meets stories.</h4> 
          <span> Built with ♡ <i style="font-family: 'Times New Roman', Times, serif;">by Digital Dynamic.</i>.</span>
     </footer>
-    <button id="topBtn" title="Go to top"><i class="fa-solid fa-angles-up"></i></i></button>
+    <button id="topBtn" title="Go to top" data-aos="fade-up"><i class="fa-solid fa-angles-up"></i></i></button>
     <!-- Swiper -->
     <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!-- aos -->
+     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
     <!-- JS -->
      <script src="script.js"></script>
     <script src="js/hero.js"></script>

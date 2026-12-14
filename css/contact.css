@@ -209,3 +209,16 @@
         padding: 22px 18px;
     }
 }
+/* ________________________ */
+.success-message {
+    display: none;
+    color: #4CAF50;
+    font-size: .85rem;
+    text-align: center;
+    margin-top: 18px;
+    line-height: 1.5;
+}
+
+.success-message.show {
+    display: block;
+}
